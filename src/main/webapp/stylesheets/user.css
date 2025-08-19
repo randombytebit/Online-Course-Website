@@ -1,0 +1,139 @@
+/* Content Area */
+.content {
+    display: flex;
+    background-color: #D9D9D9;
+    width: 100%;
+    height: calc(100vh - 83px)
+}
+
+.content-screen {
+    margin: 20px;
+    width: 100%;
+    background-color: transparent;
+}
+
+.student-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.admin-card {
+    padding:20px;
+    margin-bottom: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.card-result {
+    background-color: #E9ECEF;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    border: 2px solid #D9D9D9;
+    border-radius: 8px;
+    display: flex;
+    max-height: 75px;
+}
+
+.user_name-container {
+    flex-shrink: 0;
+    width: 239px;
+    margin-right: 20px;
+}
+
+.email_password-container {
+    flex-shrink: 0;
+    width: 239px;
+    margin-right: 20px;
+    border: 2px solid #D9D9D9;
+    background-color: white;
+    border-radius: 8px;
+    align-content: center;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #D9D9D9;
+    background-color: transparent;
+}
+
+.card-header-container {
+    min-width: 210px;
+    display: flex;
+    flex-shrink: 0;
+    background-color: transparent;
+}
+
+.card-title {
+    font-family: "General Sans Semibold";
+    font-size: 20px;
+}
+
+.card-count {
+    font-size: 16px;
+    color: #68717A;
+    margin-inline: 10px 20px;
+    writing-mode: horizontal-tb;
+    align-self: center;
+}
+
+.student-table {
+    width: 100%;
+    overflow-y: auto;
+    border: none;
+    border-radius: 8px;
+    max-height: 229px;
+    scrollbar-width: thin;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    border: none;
+    gap: 20px
+}
+
+.student-fullname {
+    font-family: "General Sans Semibold";
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.student-username {
+    font-family: "General Sans";
+    font-size: 12px;
+    color: #68717A;
+}
+
+.student-email {
+    padding-left: 10px;
+    overflow: scroll;
+}
+
+.student-password {
+    padding-left: 10px;
+}
+
+.content-icon {
+    margin-inline: 10px;
+    writing-mode: horizontal-tb;
+    width: 20px;
+}
+
+.visible-icon {
+    background: none; /* Remove default button background */
+    border: none; /* Remove default button border */
+    cursor: pointer; /* Ensure cursor changes to pointer */
+    padding: 0; /* Remove padding */
+    margin-left: 10px; /* Maintain spacing */
+    z-index: 10; /* Ensure it sits above other elements */
+}
+
+.passwordInput {
+    border: none;
+}

@@ -1,0 +1,87 @@
+/* Custom CSS for the registration modal */
+.modal-dialog {
+    max-width: 800px;
+}
+
+.modal-content {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    max-height: 90vh;
+}
+
+.modal-body {
+    padding: 0 !important;
+}
+
+.row {
+    margin: 0;
+}
+
+.bg-image {
+    background: linear-gradient(to bottom, rgba(255,255,255,0.2), rgba(2,122,144,0.9)),
+    url('https://images.unsplash.com/photo-1542281286-9e0a16bb7366');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.welcome-text {
+    text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.btn-primary {
+    background-color: #027A90;
+    border-color: #027A90;
+}
+
+.btn-primary:hover {
+    background-color: #026a7c;
+    border-color: #026a7c;
+}
+
+.form-check-input:checked {
+    background-color: #027A90;
+    border-color: #027A90;
+}
+
+.input-group-text {
+    border-color: #ced4da;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #ced4da;
+}
+
+.btn-link {
+    text-decoration: none;
+}
+
+a {
+    color: #027A90;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Make the right side scrollable */
+.col-md-6:last-child {
+    overflow-y: auto;
+}
+
+/* Registration form container */
+.registration-form {
+    padding: 2rem !important;
+}
+
+/* Welcome text container */
+.welcome-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 2rem !important;
+}

@@ -1,0 +1,102 @@
+:root {
+    --primary: #027A90;
+    --on-primary: #FFFFFF;
+    --surface: #D9D9D9;
+    --on-surface: #E9ECEF;
+    --on-surface-secondary: #D9D9D9;
+    --dialogueSurface: #FFFFFF;
+    --title: #343A40;
+    --text: #68717A;
+    --error: #E65555;
+}
+
+/* Use var() to access defined attribute*/
+h1 {
+    color: var(--title)
+}
+
+@font-face {
+    font-family: 'General Sans';
+    src: url('../res/font/GeneralSans-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'General Sans Medium';
+    src: url('../res/font/GeneralSans-Medium.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'General Sans Semibold';
+    src: url('../res/font/GeneralSans-Semibold.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: "General Sans", sans-serif; !important;
+}
+
+.list-group, .list-group-action {
+    border-radius: 8px;
+}
+
+.list-group-item:hover {
+    background-color: var(--primary) !important;
+    color: var(--on-primary) !important;
+    transition: all 0.3s ease-in-out;
+    h6, small, p {
+        color: var(--on-primary) !important;
+    }
+
+    .badge .bg-light {
+        background-color: var(--title); !important;
+        color: var(--on-primary);!important;
+
+    }
+}
+
+.list-group-item.active {
+    background-color: var(--primary) !important;
+}
+
+.title-div {
+    vertical-align: center;
+    margin-bottom: 16px;
+    display: flex;
+    h2 {
+        margin: 0;
+    }
+}
+
+#img_navBt_back {
+    border-radius: 50%;
+    padding: 10px;
+    background-color: var(--surface);
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.main-content {
+    /* Keep at least 20px padding, even on smaller screens */
+    padding: 20px max(20px, calc((100vw - 1200px - 256px) / 2)) 20px max(20px, calc((100vw - 1200px - 256px) / 2 + 20px));
+
+    .vote-his-view {
+        display: flex;
+        flex-grow: 1;
+    }
+
+    .vote-table-view {
+        flex-grow: 1;
+    }
+
+    .vote-metrics-view {
+        padding-left: 16px;
+        flex-grow: 1;
+        max-width: 400px;
+    }
+}
+

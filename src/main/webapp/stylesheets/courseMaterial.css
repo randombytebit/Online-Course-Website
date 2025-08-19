@@ -1,0 +1,80 @@
+/* Course Material Specific Styles */
+.course-title {
+    margin-bottom: 20px;
+    color: var(--title);
+    font-family: "General Sans Semibold";
+}
+
+.card {
+    border-radius: var(--radius);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.comments {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+#comment-list {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.comment-form {
+    margin-top: auto;
+}
+
+.list-group {
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.list-group-item {
+    border-left: none;
+    border-right: none;
+}
+
+.list-group-item:first-child {
+    border-top: none;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+.list-group-item.active {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* Make the row take full height of the main content area */
+.row {
+    height: calc(100% - 60px); /* Subtract the height of the course title */
+}
+
+/* Make columns equal height */
+.col-md-4 {
+    height: 100%;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+    .row {
+        height: auto;
+    }
+    
+    .col-md-4 {
+        margin-bottom: 20px;
+    }
+}

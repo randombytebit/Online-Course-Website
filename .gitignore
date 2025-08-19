@@ -1,0 +1,61 @@
+# Build Artifacts
+/target/
+/build/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+.project
+.classpath
+.settings/
+
+# Gradle
+.gradle/
+build/
+
+# IDE specific files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
+
+# Log files
+*.log
+logs/
+
+# Environment variables and configuration
+.env
+application*.properties.local
+application*.yml.local
+
+# Test reports and coverage
+/target/surefire-reports/
+/build/reports/tests/
+/build/jacocoHtml/
+
+# STS (Spring Tool Suite)
+.metadata/
+
+# Eclipse
+.apt_generated/
+.factorypath
+.springBeans
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Others
+*.swp
+*.bak
+*.orig

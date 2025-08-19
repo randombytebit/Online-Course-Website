@@ -1,0 +1,52 @@
+.poll-comment-wrapper {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+
+.poll-container {
+    flex: 2;
+    max-width: 1000px;
+    min-height: 500px;
+    background: #fff;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+
+
+
+.comment-container {
+    width: 300px;
+    max-height: 500px;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.comment-container {
+    display: flex;
+    flex-direction: column;
+    height: 500px; /* 或你想要的固定高度 */
+}
+
+.comment-list {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+.comment-input {
+    flex-shrink: 1  ;
+}
+
+
+
+

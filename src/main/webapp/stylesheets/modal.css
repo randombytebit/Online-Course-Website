@@ -1,0 +1,74 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"); /* Custom CSS for the login modal */
+
+.modal-dialog {
+    max-width: 800px;
+    display: flex;
+    align-items: center;
+    max-height: 500px;
+}
+
+.modal-content {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    max-height: 400px;
+    height: auto;
+}
+
+.bg-image {
+    background: linear-gradient(to bottom, rgba(255,255,255,0.2), rgba(2,122,144,0.9)),
+    url('https://images.unsplash.com/photo-1542281286-9e0a16bb7366');
+    background-size: cover;
+    background-position: center;
+    min-height: 100%; /* Ensure image stretches with content */
+}
+
+.welcome-text {
+    text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.btn-primary {
+    background-color: #027A90;
+    border-color: #027A90;
+}
+
+.btn-primary:hover {
+    background-color: #026a7c;
+    border-color: #026a7c;
+}
+
+.btn-light {
+    background-color: #f0f3f5;
+    color: #027A90;
+    font-weight: 500;
+}
+
+.input-group-text {
+    border-color: #ced4da;
+}
+
+.form-control:focus {
+    box-shadow: none !important;
+    border-color: #027A90 !important;
+}
+
+/* Style for input group focus state */
+.input-group:focus-within .input-group-text {
+    border-color: #027A90;
+    color: #027A90;
+}
+
+.input-group:focus-within .form-control {
+    border-color: #027A90;
+}
+
+/* Remove the right border of the input group text when focused */
+.input-group:focus-within .input-group-text.border-end-0 {
+    border-right: 0;
+}
+
+/* Remove the left border of the form control when focused */
+.input-group:focus-within .form-control.border-start-0 {
+    border-left: 0;
+}
+

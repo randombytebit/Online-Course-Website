@@ -1,0 +1,71 @@
+.content {
+    display: flex;
+    background-color: #D9D9D9;
+    width: 100%;
+    height: calc(100vh - 83px)
+}
+
+.content-screen {
+    margin: 20px;
+    width: 100%;
+    background-color: transparent;
+}
+
+.courseMaterial-card {
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    height: 100%;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #D9D9D9;
+    background-color: transparent;
+}
+
+
+.card-header-container {
+    min-width: 210px;
+    display: flex;
+    flex-shrink: 0;
+    background-color: transparent;
+}
+
+.card-title {
+    font-family: "General Sans Semibold";
+    font-size: 20px;
+}
+
+.add-container {
+    cursor: pointer;
+    flex-shrink: 0;
+    margin-left: auto;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.comment-page-table {
+    border-radius: 8px;
+    border: 2px solid #D9D9D9;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    height: 562px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    border: none;
+}
+
+.content-icon {
+    margin-inline: 10px;
+    writing-mode: horizontal-tb;
+    width: 20px;
+}

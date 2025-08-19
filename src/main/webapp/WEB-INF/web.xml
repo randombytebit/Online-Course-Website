@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>Course Page Web Application</display-name>
+    
+    <!-- Default welcome file -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- Static Resource Configuration -->
+    <servlet-mapping>
+        <servlet-name>default</servlet-name>
+        <url-pattern>/stylesheets/*</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>default</servlet-name>
+        <url-pattern>/images/*</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>default</servlet-name>
+        <url-pattern>/res/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>Teacher Editing Page</servlet-name>
+        <jsp-file>/WEB-INF/jsp/teacher_edit_overview.jsp</jsp-file>
+        <init-param>
+            <param-name>title</param-name>
+            <param-value>Page for teacher editing</param-value>
+        </init-param>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>Teacher Editing Page</servlet-name>
+        <url-pattern>/edit</url-pattern>
+    </servlet-mapping>
+
+</web-app>
