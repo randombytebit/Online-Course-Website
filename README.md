@@ -62,17 +62,17 @@ The project follows a standard layered Spring Boot architecture:
 src/
 └── main/
     ├── java/
-    │   └── com/example/[projectname]/
+    │   └── hkmu/web/project/
     │       ├── controller/        # REST controllers — handles HTTP requests
     │       ├── service/           # Business logic layer
     │       ├── repository/        # Spring Data JPA repositories
     │       ├── model/             # JPA entity classes
     │       ├── dto/               # Data Transfer Objects
     │       ├── config/            # Spring Security and app configuration
-    │       └── [Application].java # Entry point
+    │       └── WebProjectCoursePageApplication.java # Entry point
     └── resources/
         ├── static/                # Frontend assets (CSS, JS)
-        ├── templates/             # Thymeleaf / HTML templates
+        ├── database/              # Database design
         └── application.properties # App and H2 database config
 ```
 
